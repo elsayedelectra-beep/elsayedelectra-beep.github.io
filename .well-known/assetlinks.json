@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.maintainmax.app",
+    "sha256_cert_fingerprints": ["A7:31:94:DF:A6:CB:38:A7:0E:07:B9:3F:22:EE:F4:AD:83:95:E0:C4:69:EC:A2:B4:23:F7:79:C8:54:0C:D9:D1"]
+  }
+}]
